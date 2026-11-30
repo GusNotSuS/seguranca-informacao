@@ -26,3 +26,8 @@ venv/
 .vscode/
 .idea/
 .DS_Store
+
+.venv/
+.env
+usuarios_xpresso.json
+__pycache__/
