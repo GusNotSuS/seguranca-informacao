@@ -192,3 +192,8 @@ Run metrics:
                 Medium: 3
                 High: 4
 Files skipped (0):
+
+$ python testar_seguranca.py
+1. Hash armazenado de Carlos: 2321994d85d661d792223f647000c65f
+2. Teste IDOR -> HTTP 200: {'mensagem': 'Ouro transferido', 'saldo_remetente': 8000}
+3. Teste Erro Interno -> HTTP 500: {'caminho_db': 'C:\\Users\\LGFCarvalho\\Desktop\\Estudo\\seguranca-informacao\\Entrega 4\\usuarios_xpresso.json', 'debug': False, 'erro_interno': "ZeroDivisionError('division by zero')"}

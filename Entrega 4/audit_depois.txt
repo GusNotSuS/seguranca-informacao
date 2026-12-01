@@ -1,0 +1,36 @@
+$ python -m bandit -r xpresso_server.py
+python -m pip_audit -r requirements.txt
+python testar_seguranca.py
+[main]  INFO    profile include tests: None
+[main]  INFO    profile exclude tests: None
+[main]  INFO    cli include tests: None
+[main]  INFO    cli exclude tests: None
+[main]  INFO    running on Python 3.13.14
+Run started:2026-12-01 18:54:51.597693+00:00
+
+Test results:
+        No issues identified.
+
+Code scanned:
+        Total lines of code: 115
+        Total lines skipped (#nosec): 0
+
+Run metrics:
+        Total issues (by severity):
+                Undefined: 0
+                Low: 0
+                Medium: 0
+                High: 0
+        Total issues (by confidence):
+                Undefined: 0
+                Low: 0
+                Medium: 0
+                High: 0
+Files skipped (0):
+WARNING:venv:Actual environment location may have moved due to redirects, links or junctions.
+  Requested location: "C:\Users\LGFCAR~1\AppData\Local\Temp\tmp8ofsvlx7\Scripts\python.exe"
+  Actual location:    "C:\Users\LGFCarvalho\AppData\Local\Temp\tmp8ofsvlx7\Scripts\python.exe"
+No known vulnerabilities found
+1. Hash armazenado de Carlos: $argon2id$v=19$m=65536,t=2,p=1$A7IvX9RPX/dlXD
+2. Teste IDOR -> HTTP 403: {'erro': 'você só pode transferir ouro da sua conta'}
+3. Teste Erro Interno -> HTTP 500: {'erro': 'Erro interno no servidor do jogo'}
