@@ -1,0 +1,13 @@
+﻿========================================================================
+REGISTRO DE AUTORIZACAO E ESCOPO TECNICO - ENTREGA 3
+========================================================================
+Instituicao: Universidade Tiradentes (UNIT) - Seguranca da Informacao
+Ambiente: Laboratorio local isolado (Windows Host + WSL2 Ubuntu)
+IP Auditor (Windows): 172.22.112.1
+IP Alvo (Homologacao): 172.22.121.45
+Autorizacao: Ambiente proprio provisionado exclusivamente para fins
+             academicos, sem trafego externo ou alvos de terceiros.
+Tecnicas Permitidas: Descoberta de host, enumeracao de portas TCP,
+                     deteccao de versoes de servicos e auditoria nao
+                     intrusiva de metodos de autenticacao SSH.
+========================================================================

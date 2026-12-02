@@ -1,0 +1,60 @@
+﻿Starting Nmap 7.80 ( https://nmap.org ) at 2026-11-24 21:32 Hora PadrÒo de Buenos Aires
+Debugging Increased to 1.
+mass_rdns: 0.01s 0/1 [#: 2, OK: 0, NX: 0, DR: 0, SF: 0, TR: 1]
+DNS resolution of 1 IPs took 0.01s. Mode: Async [#: 2, OK: 0, NX: 1, DR: 0, SF: 0, TR: 1, CN: 0]
+Overall sending rates: 71.43 packets / s.
+NSE: Script scanning 172.22.121.45.
+NSE: Starting runlevel 1 (of 1) scan.
+NSE: Starting ssh2-enum-algos against 172.22.121.45:22.
+NSE: Finished ssh2-enum-algos against 172.22.121.45:22.
+Nmap scan report for 172.22.121.45
+Host is up (0.0020s latency).
+Scanned at 2026-11-24 21:32:35 Hora PadrÒo de Buenos Aires for 0s
+
+PORT   STATE SERVICE
+22/tcp open  ssh
+| ssh2-enum-algos: 
+|   kex_algorithms: (10)
+|       mlkem768x25519-sha256
+|       sntrup761x25519-sha512
+|       sntrup761x25519-sha512@openssh.com
+|       curve25519-sha256
+|       curve25519-sha256@libssh.org
+|       ecdh-sha2-nistp256
+|       ecdh-sha2-nistp384
+|       ecdh-sha2-nistp521
+|       ext-info-s
+|       kex-strict-s-v00@openssh.com
+|   server_host_key_algorithms: (4)
+|       rsa-sha2-512
+|       rsa-sha2-256
+|       ecdsa-sha2-nistp256
+|       ssh-ed25519
+|   encryption_algorithms: (6)
+|       chacha20-poly1305@openssh.com
+|       aes128-gcm@openssh.com
+|       aes256-gcm@openssh.com
+|       aes128-ctr
+|       aes192-ctr
+|       aes256-ctr
+|   mac_algorithms: (10)
+|       umac-64-etm@openssh.com
+|       umac-128-etm@openssh.com
+|       hmac-sha2-256-etm@openssh.com
+|       hmac-sha2-512-etm@openssh.com
+|       hmac-sha1-etm@openssh.com
+|       umac-64@openssh.com
+|       umac-128@openssh.com
+|       hmac-sha2-256
+|       hmac-sha2-512
+|       hmac-sha1
+|   compression_algorithms: (2)
+|       none
+|_      zlib@openssh.com
+Final times for host: srtt: 2000 rttvar: 5000  to: 100000
+
+NSE: Script Post-scanning.
+NSE: Starting runlevel 1 (of 1) scan.
+Read from D:\Nmap: nmap-payloads nmap-services.
+Nmap done: 1 IP address (1 host up) scanned in 1.94 seconds
+doub@172.22.121.45: Permission denied (publickey,password).

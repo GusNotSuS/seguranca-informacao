@@ -1,0 +1,9 @@
+# Nmap 7.80 scan initiated Tue Nov 24 21:25:09 2026 as: D:\\Nmap\\nmap.exe -sT -p 22,80 -Pn --unprivileged -oN 01_descoberta_host.txt 172.22.121.45
+Nmap scan report for 172.22.121.45
+Host is up (0.0027s latency).
+
+PORT   STATE SERVICE
+22/tcp open  ssh
+80/tcp open  http
+
+# Nmap done at Tue Nov 24 21:25:09 2026 -- 1 IP address (1 host up) scanned in 0.14 seconds

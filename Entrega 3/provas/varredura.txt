@@ -1,0 +1,47 @@
+# Nmap 7.80 scan initiated Tue Nov 24 21:25:10 2026 as: D:\\Nmap\\nmap.exe -sT -sV -p 1-1024,8080 -T4 -Pn --unprivileged --min-rate 500 -oN 02_varredura_inicial.txt 172.22.121.45
+Nmap scan report for 172.22.121.45
+Host is up (0.0019s latency).
+Not shown: 1021 filtered ports
+PORT     STATE SERVICE    VERSION
+21/tcp   open  ftp        vsftpd 3.0.5
+22/tcp   open  ssh        OpenSSH 10.2p1 Ubuntu 2ubuntu3.8 (Ubuntu Linux; protocol 2.0)
+80/tcp   open  http       nginx 1.28.3 (Ubuntu)
+8080/tcp open  http-proxy SimpleHTTP/0.6 Python/3.14.4
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port8080-TCP:V=7.80%I=7%D=11/24%Time=6B062B1D%P=i686-pc-windows-windows
+SF:%r(HTTPOptions,2AE,"HTTP/1\.0\x20501\x20Unsupported\x20method\x20\('OPT
+SF:IONS'\)\r\nServer:\x20SimpleHTTP/0\.6\x20Python/3\.14\.4\r\nDate:\x20We
+SF:d,\x2025\x20Nov\x202026\x2000:26:05\x20GMT\r\nConnection:\x20close\r\nC
+SF:ontent-Type:\x20text/html;charset=utf-8\r\nContent-Length:\x20485\r\n\r
+SF:\n<!DOCTYPE\x20HTML>\n<html\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x
+SF:20\x20\x20\x20\x20\x20\x20\x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20
+SF:\x20\x20\x20\x20\x20<style\x20type=\"text/css\">\n\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20:root\x20{\n\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20color-scheme:\x20light\x20dark;\n\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20}\n\x20\x20\x20\x20\x20\x20\x
+SF:20\x20</style>\n\x20\x20\x20\x20\x20\x20\x20\x20<title>Error\x20respons
+SF:e</title>\n\x20\x20\x20\x20</head>\n\x20\x20\x20\x20<body>\n\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20<h1>Error\x20response</h1>\n\x20\x20\x20\x20\x20\x
+SF:20\x20\x20<p>Error\x20code:\x20501</p>\n\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0<p>Message:\x20Unsupported\x20method\x20\('OPTIONS'\)\.</p>\n\x20\x20\
+SF:x20\x20\x20\x20\x20\x20<p>Error\x20code\x20explanation:\x20501\x20-\x20
+SF:Server\x20does\x20not\x20support\x20this\x20operation\.</p>\n\x20\x20\x
+SF:20\x20</body>\n</html>\n")%r(RTSPRequest,1E9,"<!DOCTYPE\x20HTML>\n<html
+SF:\x20lang=\"en\">\n\x20\x20\x20\x20<head>\n\x20\x20\x20\x20\x20\x20\x20\
+SF:x20<meta\x20charset=\"utf-8\">\n\x20\x20\x20\x20\x20\x20\x20\x20<style\
+SF:x20type=\"text/css\">\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF::root\x20{\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20color-scheme:\x20light\x20dark;\n\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20}\n\x20\x20\x20\x20\x20\x20\x20\x20</style>\n\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20<title>Error\x20response</title>\n\x20\x20\x20\x20
+SF:</head>\n\x20\x20\x20\x20<body>\n\x20\x20\x20\x20\x20\x20\x20\x20<h1>Er
+SF:ror\x20response</h1>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Error\x20code:
+SF:\x20400</p>\n\x20\x20\x20\x20\x20\x20\x20\x20<p>Message:\x20Bad\x20requ
+SF:est\x20version\x20\('RTSP/1\.0'\)\.</p>\n\x20\x20\x20\x20\x20\x20\x20\x
+SF:20<p>Error\x20code\x20explanation:\x20400\x20-\x20Bad\x20request\x20syn
+SF:tax\x20or\x20unsupported\x20method\.</p>\n\x20\x20\x20\x20</body>\n</ht
+SF:ml>\n");
+Service Info: OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Nov 24 21:27:37 2026 -- 1 IP address (1 host up) scanned in 147.56 seconds
